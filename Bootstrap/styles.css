@@ -1,0 +1,14 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.wrap-car{
+    width: 800px;
+}
+p{
+   width: 100%;
+    text-align: center;
+}
